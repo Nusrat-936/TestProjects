@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">DayPilot</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_agent">AI Agent</string>
+    <string name="nav_template">Python Kit</string>
+    <string name="hero_title">Daily Command</string>
+    <string name="hero_subtitle">SQLite tasks, recurring routines &amp; human-approved MCP actions</string>
+    <string name="add_task_cd">Add a new task</string>
+    <string name="edit_task_cd">Edit task</string>
+    <string name="delete_task_cd">Delete task</string>
+    <string name="complete_task_cd">Complete task</string>
+    <string name="audit_log_cd">Open MCP tool audit log</string>
+    <string name="copy_file_cd">Copy file to clipboard</string>
+    <string name="share_project_cd">Share Python template project</string>
+    <string name="send_prompt_cd">Send prompt to AI manager</string>
+    <string name="approve_action">Approve &amp; Run</string>
+    <string name="reject_action">Reject</string>
+    <string name="approve_all_actions">Approve All</string>
+    <string name="empty_tasks_title">Your slate is clear</string>
+    <string name="empty_tasks_subtitle">Add a one-time or recurring task, or ask the AI Agent to plan your day.</string>
+    <string name="agent_input_placeholder">Ask DayPilot to plan, add daily/weekly routines…</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+</resources>

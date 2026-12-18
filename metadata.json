@@ -1,0 +1,6 @@
+{
+  "name": "DayPilot",
+  "description": "Personal AI daily life manager with local SQLite task storage, MCP-style tool calls with human approval, and a complete runnable Python Ollama agent project template.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
